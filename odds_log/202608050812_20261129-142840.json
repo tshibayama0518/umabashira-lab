@@ -1,0 +1,152 @@
+{
+    "id":  "202608050812",
+    "taken":  "2026-11-29 14:28:40",
+    "status":  "middle",
+    "official":  "2026-11-29 14:28:21",
+    "horses":  [
+                   {
+                       "name":  "ジェニファー",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "14.3",
+                       "placeMin":  "3.8",
+                       "placeMax":  "5.2"
+                   },
+                   {
+                       "name":  "モズナナスター",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "41.2",
+                       "placeMin":  "7.5",
+                       "placeMax":  "10.6"
+                   },
+                   {
+                       "name":  "ヤブサメ",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "11.2",
+                       "placeMin":  "3.5",
+                       "placeMax":  "4.9"
+                   },
+                   {
+                       "name":  "オタルエバー",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "79.2",
+                       "placeMin":  "12.2",
+                       "placeMax":  "17.4"
+                   },
+                   {
+                       "name":  "レイピア",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "5.9",
+                       "placeMin":  "1.9",
+                       "placeMax":  "2.5"
+                   },
+                   {
+                       "name":  "インブロリオ",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "11.2",
+                       "placeMin":  "3.3",
+                       "placeMax":  "4.6"
+                   },
+                   {
+                       "name":  "リリージョワ",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "4.1",
+                       "placeMin":  "1.5",
+                       "placeMax":  "1.8"
+                   },
+                   {
+                       "name":  "ゾンニッヒ",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "76.9",
+                       "placeMin":  "12.2",
+                       "placeMax":  "17.5"
+                   },
+                   {
+                       "name":  "メイショウソラフネ",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "63.8",
+                       "placeMin":  "11.2",
+                       "placeMax":  "15.9"
+                   },
+                   {
+                       "name":  "ルシード",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "22.4",
+                       "placeMin":  "4.2",
+                       "placeMax":  "5.8"
+                   },
+                   {
+                       "name":  "インビンシブルパパ",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "12.3",
+                       "placeMin":  "4.8",
+                       "placeMax":  "6.7"
+                   },
+                   {
+                       "name":  "デアヴェローチェ",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "12.0",
+                       "placeMin":  "3.8",
+                       "placeMax":  "5.3"
+                   },
+                   {
+                       "name":  "ヨシノイースター",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "29.9",
+                       "placeMin":  "5.5",
+                       "placeMax":  "7.8"
+                   },
+                   {
+                       "name":  "クラスペディア",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "14.4",
+                       "placeMin":  "3.8",
+                       "placeMax":  "5.3"
+                   },
+                   {
+                       "name":  "フォーゲル",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "20.4",
+                       "placeMin":  "4.4",
+                       "placeMax":  "6.1"
+                   },
+                   {
+                       "name":  "ビッグシーザー",
+                       "num":  "16",
+                       "cancel":  true,
+                       "win":  "",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ナムラクララ",
+                       "num":  "17",
+                       "cancel":  false,
+                       "win":  "24.0",
+                       "placeMin":  "5.4",
+                       "placeMax":  "7.5"
+                   },
+                   {
+                       "name":  "エーティーマクフィ",
+                       "num":  "18",
+                       "cancel":  false,
+                       "win":  "7.9",
+                       "placeMin":  "2.2",
+                       "placeMax":  "3.0"
+                   }
+               ]
+}

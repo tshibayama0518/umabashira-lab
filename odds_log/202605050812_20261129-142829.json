@@ -1,0 +1,152 @@
+{
+    "id":  "202605050812",
+    "taken":  "2026-11-29 14:28:29",
+    "status":  "middle",
+    "official":  "2026-11-29 14:28:01",
+    "horses":  [
+                   {
+                       "name":  "ヘデントール",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "36.5",
+                       "placeMin":  "5.4",
+                       "placeMax":  "7.7"
+                   },
+                   {
+                       "name":  "コスモキュランダ",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "119.8",
+                       "placeMin":  "15.9",
+                       "placeMax":  "23.2"
+                   },
+                   {
+                       "name":  "メイショウタバル",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "9.3",
+                       "placeMin":  "3.3",
+                       "placeMax":  "4.6"
+                   },
+                   {
+                       "name":  "クロワデュノール",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "6.0",
+                       "placeMin":  "2.0",
+                       "placeMax":  "2.7"
+                   },
+                   {
+                       "name":  "シェイクユアハート",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "65.1",
+                       "placeMin":  "8.6",
+                       "placeMax":  "12.5"
+                   },
+                   {
+                       "name":  "マスカレードボール",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "5.8",
+                       "placeMin":  "1.9",
+                       "placeMax":  "2.5"
+                   },
+                   {
+                       "name":  "ファイアンクランツ",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "104.0",
+                       "placeMin":  "12.6",
+                       "placeMax":  "18.4"
+                   },
+                   {
+                       "name":  "オンブズマン",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "4.6",
+                       "placeMin":  "2.0",
+                       "placeMax":  "2.7"
+                   },
+                   {
+                       "name":  "カランダガン",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "4.9",
+                       "placeMin":  "1.6",
+                       "placeMax":  "2.1"
+                   },
+                   {
+                       "name":  "ミニーホーク",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "20.2",
+                       "placeMin":  "4.2",
+                       "placeMax":  "5.9"
+                   },
+                   {
+                       "name":  "ヴェルテンベルク",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "152.4",
+                       "placeMin":  "20.7",
+                       "placeMax":  "30.3"
+                   },
+                   {
+                       "name":  "テアオ",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "41.6",
+                       "placeMin":  "7.7",
+                       "placeMax":  "11.2"
+                   },
+                   {
+                       "name":  "アーバンシック",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "109.4",
+                       "placeMin":  "12.5",
+                       "placeMax":  "18.3"
+                   },
+                   {
+                       "name":  "タガノデュード",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "84.4",
+                       "placeMin":  "8.3",
+                       "placeMax":  "12.1"
+                   },
+                   {
+                       "name":  "エキサイトバイオ",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "204.1",
+                       "placeMin":  "29.5",
+                       "placeMax":  "43.2"
+                   },
+                   {
+                       "name":  "ダノンデサイル",
+                       "num":  "16",
+                       "cancel":  false,
+                       "win":  "4.8",
+                       "placeMin":  "1.6",
+                       "placeMax":  "2.0"
+                   },
+                   {
+                       "name":  "ゴリアット",
+                       "num":  "17",
+                       "cancel":  false,
+                       "win":  "73.5",
+                       "placeMin":  "11.2",
+                       "placeMax":  "16.3"
+                   },
+                   {
+                       "name":  "エシカルダイヤモンド",
+                       "num":  "18",
+                       "cancel":  false,
+                       "win":  "117.9",
+                       "placeMin":  "17.7",
+                       "placeMax":  "26.0"
+                   }
+               ]
+}
