@@ -1,0 +1,128 @@
+{
+    "id":  "202606050111",
+    "taken":  "2026-12-05 14:28:29",
+    "status":  "middle",
+    "official":  "2026-12-05 14:26:50",
+    "horses":  [
+                   {
+                       "name":  "ゴールデンスナップ",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "12.3",
+                       "placeMin":  "2.7",
+                       "placeMax":  "3.7"
+                   },
+                   {
+                       "name":  "シルブロン",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "101.9",
+                       "placeMin":  "12.7",
+                       "placeMax":  "18.7"
+                   },
+                   {
+                       "name":  "ミラージュナイト",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "5.1",
+                       "placeMin":  "1.8",
+                       "placeMax":  "2.5"
+                   },
+                   {
+                       "name":  "マイネルカンパーナ",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "23.3",
+                       "placeMin":  "3.5",
+                       "placeMax":  "5.0"
+                   },
+                   {
+                       "name":  "メリオーレム",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "77.4",
+                       "placeMin":  "10.3",
+                       "placeMax":  "15.1"
+                   },
+                   {
+                       "name":  "ヴェルミセル",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "47.4",
+                       "placeMin":  "6.1",
+                       "placeMax":  "8.8"
+                   },
+                   {
+                       "name":  "メイショウブレゲ",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "116.4",
+                       "placeMin":  "14.0",
+                       "placeMax":  "20.5"
+                   },
+                   {
+                       "name":  "チャックネイト",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "12.1",
+                       "placeMin":  "3.2",
+                       "placeMax":  "4.5"
+                   },
+                   {
+                       "name":  "ローシャムパーク",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "5.9",
+                       "placeMin":  "1.9",
+                       "placeMax":  "2.6"
+                   },
+                   {
+                       "name":  "ブレイヴロッカー",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "28.8",
+                       "placeMin":  "4.6",
+                       "placeMax":  "6.5"
+                   },
+                   {
+                       "name":  "コーチェラバレー",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "6.2",
+                       "placeMin":  "2.4",
+                       "placeMax":  "3.3"
+                   },
+                   {
+                       "name":  "パンジャ",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "14.5",
+                       "placeMin":  "4.2",
+                       "placeMax":  "5.9"
+                   },
+                   {
+                       "name":  "ホーエリート",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "3.5",
+                       "placeMin":  "1.4",
+                       "placeMax":  "1.7"
+                   },
+                   {
+                       "name":  "ショウナンラプンタ",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "12.8",
+                       "placeMin":  "3.2",
+                       "placeMax":  "4.5"
+                   },
+                   {
+                       "name":  "コスモブッドレア",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "150.8",
+                       "placeMin":  "17.8",
+                       "placeMax":  "26.1"
+                   }
+               ]
+}
