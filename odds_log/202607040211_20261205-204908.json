@@ -1,0 +1,136 @@
+{
+    "id":  "202607040211",
+    "taken":  "2026-12-05 20:49:08",
+    "status":  "middle",
+    "official":  "2026-12-05 20:46:58",
+    "horses":  [
+                   {
+                       "name":  "ヴァルツァーシャル",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "44.3",
+                       "placeMin":  "5.0",
+                       "placeMax":  "8.3"
+                   },
+                   {
+                       "name":  "ドンインザムード",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "38.9",
+                       "placeMin":  "4.9",
+                       "placeMax":  "8.1"
+                   },
+                   {
+                       "name":  "テンカジョウ",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "102.7",
+                       "placeMin":  "12.2",
+                       "placeMax":  "20.7"
+                   },
+                   {
+                       "name":  "パイロマンサー",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "25.9",
+                       "placeMin":  "4.7",
+                       "placeMax":  "7.7"
+                   },
+                   {
+                       "name":  "シルバーレシオ",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "6.7",
+                       "placeMin":  "2.1",
+                       "placeMax":  "3.3"
+                   },
+                   {
+                       "name":  "カズタンジャー",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "196.3",
+                       "placeMin":  "27.4",
+                       "placeMax":  "46.6"
+                   },
+                   {
+                       "name":  "ラムジェット",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "46.0",
+                       "placeMin":  "5.0",
+                       "placeMax":  "8.3"
+                   },
+                   {
+                       "name":  "ペリエール",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "19.9",
+                       "placeMin":  "6.3",
+                       "placeMax":  "10.5"
+                   },
+                   {
+                       "name":  "バトルクライ",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "129.5",
+                       "placeMin":  "12.4",
+                       "placeMax":  "21.1"
+                   },
+                   {
+                       "name":  "ロードクロンヌ",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "12.6",
+                       "placeMin":  "2.6",
+                       "placeMax":  "4.1"
+                   },
+                   {
+                       "name":  "ミッキーファイト",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "2.0",
+                       "placeMin":  "1.1",
+                       "placeMax":  "1.4"
+                   },
+                   {
+                       "name":  "ウィルソンテソーロ",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "8.4",
+                       "placeMin":  "1.7",
+                       "placeMax":  "2.6"
+                   },
+                   {
+                       "name":  "ダブルハートボンド",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "5.9",
+                       "placeMin":  "1.6",
+                       "placeMax":  "2.4"
+                   },
+                   {
+                       "name":  "ハピ",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "91.7",
+                       "placeMin":  "9.1",
+                       "placeMax":  "15.4"
+                   },
+                   {
+                       "name":  "ルヴァレドクール",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "54.1",
+                       "placeMin":  "7.3",
+                       "placeMax":  "12.3"
+                   },
+                   {
+                       "name":  "ムルソー",
+                       "num":  "16",
+                       "cancel":  false,
+                       "win":  "29.9",
+                       "placeMin":  "4.1",
+                       "placeMax":  "6.7"
+                   }
+               ]
+}
