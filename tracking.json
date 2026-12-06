@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-06 20:45",
+    "updated":  "2026-12-07 07:27",
     "races":  [
                   {
                       "id":  "202603030511",
@@ -180,6 +180,96 @@
                                   "trio":  3540,
                                   "value":  0
                               }
+                  },
+                  {
+                      "id":  "202606050111",
+                      "date":  "2026-12-05",
+                      "race":  "ステイヤーズS",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-05 14:30:51",
+                      "honsei":  "ホーエリート",
+                      "honFinish":  "4",
+                      "honOdds":  "3.4",
+                      "winner":  "ローシャムパーク",
+                      "winnerMark":  "△",
+                      "winnerOdds":  "5.5",
+                      "favFinish":  "4",
+                      "favWinPay":  0,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  100,
+                                    "trio":  1000,
+                                    "value":  0
+                                },
+                      "ret":  {
+                                  "win":  0,
+                                  "quinella":  0,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
+                  },
+                  {
+                      "id":  "202609050111",
+                      "date":  "2026-12-05",
+                      "race":  "鳴尾記念",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-05 14:30:52",
+                      "honsei":  "サトノシャイニング",
+                      "honFinish":  "7",
+                      "honOdds":  "5.5",
+                      "winner":  "レディネス",
+                      "winnerMark":  "△",
+                      "winnerOdds":  "9.3",
+                      "favFinish":  "13",
+                      "favWinPay":  0,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  0,
+                                    "trio":  600,
+                                    "value":  200
+                                },
+                      "ret":  {
+                                  "win":  0,
+                                  "quinella":  0,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
+                  },
+                  {
+                      "id":  "202607040211",
+                      "date":  "2026-12-06",
+                      "race":  "チャンピオンズC",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-06 14:27:56",
+                      "honsei":  "ミッキーファイト",
+                      "honFinish":  "1",
+                      "honOdds":  "1.9",
+                      "winner":  "ミッキーファイト",
+                      "winnerMark":  "◎",
+                      "winnerOdds":  "1.9",
+                      "favFinish":  "1",
+                      "favWinPay":  190,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  0,
+                                    "trio":  600,
+                                    "value":  0
+                                },
+                      "ret":  {
+                                  "win":  190,
+                                  "quinella":  750,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
                   }
               ],
     "week":  [
@@ -189,7 +279,7 @@
                      "start":  "15:45",
                      "name":  "ステイヤーズ",
                      "grade":  "G2",
-                     "recorded":  false
+                     "recorded":  true
                  },
                  {
                      "id":  "202609050111",
@@ -197,7 +287,7 @@
                      "start":  "15:30",
                      "name":  "鳴尾記念",
                      "grade":  "G3",
-                     "recorded":  false
+                     "recorded":  true
                  },
                  {
                      "id":  "202607040211",
@@ -205,7 +295,7 @@
                      "start":  "15:40",
                      "name":  "チャンピオン",
                      "grade":  "G1",
-                     "recorded":  false
+                     "recorded":  true
                  }
              ]
 }
