@@ -7,6 +7,7 @@ on:
     - cron: '0 9 * * 4'       # 木 18:00 JST  plan（今週の重賞を探して予想）
     - cron: '0 11 * * 5,6,0'  # 金土日 20:00 JST  update（今週の未発走レースすべて）
     - cron: '40 3 * * 6,0,1'  # 土日月 12:40 JST  update（5時間以内のレース）GitHubは1時間以上遅れることがあるので早めに
+    - cron: '10 5 * * 6,0,1'  # 土日月 14:10 JST  update（予備。昼の実行が遅れた・飛んだときのため）
     - cron: '0 9 * * 1'       # 月 18:00 JST  record（結果を記録）
   workflow_dispatch:          # スマホのGitHubアプリから手動で実行できる
     inputs:
@@ -46,6 +47,7 @@ jobs:
             '0 9 * * 4'      { $mode = 'plan' }
             '0 11 * * 5,6,0' { $mode = 'update'; $within = 0 }
             '40 3 * * 6,0,1' { $mode = 'update'; $within = 5 }
+            '10 5 * * 6,0,1' { $mode = 'update'; $within = 4 }
             '0 9 * * 1'      { $mode = 'record' }
             default          { if ($env:MODE_IN) { $mode = $env:MODE_IN } }
           }
