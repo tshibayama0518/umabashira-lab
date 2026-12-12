@@ -1,0 +1,152 @@
+{
+    "id":  "202609050411",
+    "taken":  "2026-12-12 15:21:00",
+    "status":  "middle",
+    "official":  "2026-12-12 15:20:36",
+    "horses":  [
+                   {
+                       "name":  "ジーティーマイカ",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "2.2",
+                       "placeMin":  "1.4",
+                       "placeMax":  "2.0"
+                   },
+                   {
+                       "name":  "ラプチュラス",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "109.7",
+                       "placeMin":  "12.0",
+                       "placeMax":  "21.0"
+                   },
+                   {
+                       "name":  "ローズサルーテ",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "14.0",
+                       "placeMin":  "3.0",
+                       "placeMax":  "5.0"
+                   },
+                   {
+                       "name":  "タンタフェリチア",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "115.4",
+                       "placeMin":  "15.8",
+                       "placeMax":  "27.8"
+                   },
+                   {
+                       "name":  "シルバーウィル",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "19.7",
+                       "placeMin":  "3.7",
+                       "placeMax":  "6.2"
+                   },
+                   {
+                       "name":  "レイクイーン",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "60.3",
+                       "placeMin":  "8.2",
+                       "placeMax":  "14.3"
+                   },
+                   {
+                       "name":  "ルークウォーム",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "8.2",
+                       "placeMin":  "1.9",
+                       "placeMax":  "2.9"
+                   },
+                   {
+                       "name":  "イモージェン",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "71.2",
+                       "placeMin":  "8.6",
+                       "placeMax":  "15.0"
+                   },
+                   {
+                       "name":  "プルヴィナル",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "3.5",
+                       "placeMin":  "1.2",
+                       "placeMax":  "1.4"
+                   },
+                   {
+                       "name":  "タプティ",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "231.7",
+                       "placeMin":  "37.9",
+                       "placeMax":  "66.8"
+                   },
+                   {
+                       "name":  "サルーミアモール",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "133.6",
+                       "placeMin":  "13.1",
+                       "placeMax":  "23.1"
+                   },
+                   {
+                       "name":  "リサナウト",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "17.3",
+                       "placeMin":  "2.6",
+                       "placeMax":  "4.3"
+                   },
+                   {
+                       "name":  "フェリチタ",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "21.3",
+                       "placeMin":  "3.1",
+                       "placeMax":  "5.2"
+                   },
+                   {
+                       "name":  "コスモハナミズキ",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "99.6",
+                       "placeMin":  "9.6",
+                       "placeMax":  "16.8"
+                   },
+                   {
+                       "name":  "ラムラベイ",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "51.6",
+                       "placeMin":  "8.0",
+                       "placeMax":  "13.9"
+                   },
+                   {
+                       "name":  "ビップヴィーナス",
+                       "num":  "16",
+                       "cancel":  false,
+                       "win":  "56.1",
+                       "placeMin":  "7.2",
+                       "placeMax":  "12.4"
+                   },
+                   {
+                       "name":  "シティオブドリーム",
+                       "num":  "17",
+                       "cancel":  false,
+                       "win":  "17.1",
+                       "placeMin":  "2.8",
+                       "placeMax":  "4.6"
+                   },
+                   {
+                       "name":  "ワンダフルワールド",
+                       "num":  "18",
+                       "cancel":  false,
+                       "win":  "59.6",
+                       "placeMin":  "8.0",
+                       "placeMax":  "13.9"
+                   }
+               ]
+}

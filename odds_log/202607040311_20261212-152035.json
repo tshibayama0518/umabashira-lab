@@ -1,0 +1,152 @@
+{
+    "id":  "202607040311",
+    "taken":  "2026-12-12 15:20:35",
+    "status":  "middle",
+    "official":  "2026-12-12 15:19:31",
+    "horses":  [
+                   {
+                       "name":  "レディーヴァリュー",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "45.5",
+                       "placeMin":  "6.8",
+                       "placeMax":  "9.7"
+                   },
+                   {
+                       "name":  "ミッキーゴールド",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "13.3",
+                       "placeMin":  "3.5",
+                       "placeMax":  "4.9"
+                   },
+                   {
+                       "name":  "グランディア",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "18.1",
+                       "placeMin":  "3.8",
+                       "placeMax":  "5.3"
+                   },
+                   {
+                       "name":  "バルナバ",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "139.6",
+                       "placeMin":  "18.1",
+                       "placeMax":  "25.9"
+                   },
+                   {
+                       "name":  "アスクセクシーモア",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "9.1",
+                       "placeMin":  "2.6",
+                       "placeMax":  "3.5"
+                   },
+                   {
+                       "name":  "ジーティーアダマン",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "7.8",
+                       "placeMin":  "2.3",
+                       "placeMax":  "3.1"
+                   },
+                   {
+                       "name":  "サクラファレル",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "4.0",
+                       "placeMin":  "1.7",
+                       "placeMax":  "2.1"
+                   },
+                   {
+                       "name":  "アラタマフェーヴル",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "35.3",
+                       "placeMin":  "6.3",
+                       "placeMax":  "8.9"
+                   },
+                   {
+                       "name":  "キングスコール",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "53.9",
+                       "placeMin":  "9.4",
+                       "placeMax":  "13.5"
+                   },
+                   {
+                       "name":  "キングズパレス",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "79.2",
+                       "placeMin":  "9.9",
+                       "placeMax":  "14.2"
+                   },
+                   {
+                       "name":  "セキトバイースト",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "15.2",
+                       "placeMin":  "4.6",
+                       "placeMax":  "6.6"
+                   },
+                   {
+                       "name":  "ライヒスアドラー",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "4.3",
+                       "placeMin":  "1.7",
+                       "placeMax":  "2.1"
+                   },
+                   {
+                       "name":  "マテンロウレオ",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "45.9",
+                       "placeMin":  "5.9",
+                       "placeMax":  "8.4"
+                   },
+                   {
+                       "name":  "ヴェローチェエラ",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "49.1",
+                       "placeMin":  "8.7",
+                       "placeMax":  "12.5"
+                   },
+                   {
+                       "name":  "シャイニングソード",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "43.8",
+                       "placeMin":  "7.6",
+                       "placeMax":  "10.8"
+                   },
+                   {
+                       "name":  "ナムラエイハブ",
+                       "num":  "16",
+                       "cancel":  false,
+                       "win":  "315.6",
+                       "placeMin":  "43.5",
+                       "placeMax":  "62.3"
+                   },
+                   {
+                       "name":  "サヴォアフェール",
+                       "num":  "17",
+                       "cancel":  false,
+                       "win":  "6.0",
+                       "placeMin":  "2.1",
+                       "placeMax":  "2.8"
+                   },
+                   {
+                       "name":  "レーゼドラマ",
+                       "num":  "18",
+                       "cancel":  false,
+                       "win":  "61.7",
+                       "placeMin":  "9.3",
+                       "placeMax":  "13.3"
+                   }
+               ]
+}
