@@ -1,0 +1,160 @@
+{
+    "id":  "202609050611",
+    "taken":  "2026-12-14 13:33:53",
+    "status":  "yoso",
+    "official":  "2026-12-14 13:30:36",
+    "horses":  [
+                   {
+                       "name":  "イッペイ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "19.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "カレンハウ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "24.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "サトノハクマイ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "13.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "シェフザーデ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "15.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ティフォシ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "42.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ディープリメンバー",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "36.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "トウシンマジック",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "8.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ニシノフランケン",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "67.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "フィリオソラーレ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "15.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ブラッドバローズ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "3.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ブルージェイ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "7.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ブレイクソロ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "25.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ホウキフジ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "109.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ボーデコール",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "20.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ラスゲアード",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "19.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "レゾルーティオ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "81.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "レッチュベルク",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "7.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "レッドレヴェリー",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "245.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ロンドンガーズ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "28.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   }
+               ]
+}
