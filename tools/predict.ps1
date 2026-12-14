@@ -51,6 +51,8 @@ $lbl = { param($r) if ($r.num) { "$($r.num) $($r.name)" } else { $r.name } }
 foreach ($r in $rk) { "| {0} | {1} | {2} | {3} | {4:N1}% | {5} |" -f $r.mark, (& $lbl $r), $r.train, $(if ($r.odds) { "{0:N1}倍" -f $r.odds } else { '—' }), (100 * $r.p), $(if ($r.ev -ne $null) { '{0:N2}' -f $r.ev } else { '—' }) }
 ""
 $hon = $rk[0]; $par = @($rk | Select-Object -Skip 1 -First 4); $opp = @($par) + @($star | ? { $_ })
+$favR = @($rk | ? { $_.odds } | Sort-Object odds) | Select-Object -First 1
+if ($favR -and $favR -eq $hon) { "**見送り推奨**: ◎が1番人気（過去372レースでは、◎が1番人気のときの回収率は単勝81%・馬連78%と低い）"; "" }
 "買い目の目安（各100円）"
 "- 単勝: $(& $lbl $hon)"
 "- 馬連: $(& $lbl $hon) から " + (($par | % { & $lbl $_ }) -join '・') + "（$($par.Count)点）"

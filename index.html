@@ -75,6 +75,9 @@ input:focus-visible, select:focus-visible, button:focus-visible, textarea:focus-
 .bet-kind { font-weight: 700; }
 .bet-combo { font-family: var(--f-num); font-size: 13px; overflow-wrap: anywhere; }
 .bet-note { font-size: 12px; color: var(--muted); font-family: var(--f-body); }
+.skip { border: 1.5px solid var(--red); border-radius: 6px; padding: 8px 10px; font-size: 13px; line-height: 1.5; }
+.skip b { color: var(--red); }
+.skip small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
 .bet-stat { text-align: right; font-family: var(--f-num); font-size: 12.5px; white-space: nowrap; }
 .bet-stat small { display: block; color: var(--muted); }
 .fine { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
@@ -886,7 +889,12 @@ footer { font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule)
       return '<span><b class="' + MARK_CLASS[r.mark] + '">' + r.mark + '</b>' + (num(r.h.num) || "-") + " " + esc(r.h.name || "") + (r.mark === "☆" ? '（期待値 ' + r.ev.toFixed(2) + '）' : "") + '</span>';
     }).join("");
 
-    bets.innerHTML = betsFor(res).map(function (b) {
+    /* ◎が1番人気のレースは過去372レースで回収率が低い（単勝81%・馬連78%、それ以外は100%前後）ので見送りを勧める */
+    var fav = state.horses.filter(function (h) { return num(h.odds); }).sort(function (a, b) { return num(a.odds) - num(b.odds); })[0];
+    var skip = fav && res.ranked[0].h === fav
+      ? '<div class="skip"><b>見送り推奨</b>：◎が1番人気です。<small>過去の重賞372レースでは、◎が1番人気のときの回収率は単勝81%・馬連78%と低く、それ以外のときは100%前後でした。</small></div>'
+      : "";
+    bets.innerHTML = skip + betsFor(res).map(function (b) {
       return '<div class="bet"><div class="bet-kind">' + b.kind + '</div><div class="bet-combo">' + esc(b.combo) + '<div class="bet-note">' + esc(b.note) + '</div></div>' +
         '<div class="bet-stat">' + b.pts + '点 ' + (b.pts * 100).toLocaleString() + '円<small>的中率 約' + fmtPct(b.prob) + (b.ev != null ? "・期待値 " + b.ev.toFixed(2) : "") + '</small></div></div>';
     }).join("");
