@@ -4,7 +4,7 @@
   [int]$Delay = 2
 )
 # Weekly automation for JRA flat graded races (G1/G2/G3).
-#   plan   : find this week's graded races (today .. +5 days), save tracking\week.json, then run update for all
+#   plan   : find this week's graded races (today .. +6 days), save tracking\week.json, then run update for all
 #   update : refresh data + prediction for races that have not started yet; rebuild upcoming.json (all races of the week)
 #   record : record results for races that finished and are not recorded yet
 $ErrorActionPreference = 'Stop'
@@ -21,7 +21,7 @@ function Load-Week { if (Test-Path $weekFile) { return @(Get-Content -Raw -Encod
 
 if ($Mode -eq 'plan') {
   $found = @()
-  for ($d = 0; $d -le 5; $d++) {
+  for ($d = 0; $d -le 6; $d++) {   # 6 days ahead so a Monday run still reaches Sunday
     $day = (Get-Date).Date.AddDays($d); $ds = $day.ToString('yyyyMMdd')
     $h = Get-Page "https://race.netkeiba.com/top/race_list_sub.html?kaisai_date=$ds"
     foreach ($li in [regex]::Matches($h, '(?s)<li class="RaceList_DataItem.*?</li>')) {
