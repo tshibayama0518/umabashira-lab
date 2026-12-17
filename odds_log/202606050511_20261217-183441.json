@@ -1,0 +1,136 @@
+{
+    "id":  "202606050511",
+    "taken":  "2026-12-17 18:34:41",
+    "status":  "yoso",
+    "official":  "2026-12-17 18:30:18",
+    "horses":  [
+                   {
+                       "name":  "ウイントワイライト",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "30.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "エリカエクスプレス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "3.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "サキドリトッケン",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "64.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ジョイフルニュース",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "2.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "セフィロ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "20.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "タイセイボーグ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "10.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ドロップオブライト",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "15.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ナムラコスモス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "23.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "マスターソアラ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "6.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "マピュース",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "29.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ミアネーロ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "14.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ランフォーヴァウ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "105.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "リラボニート",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "64.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ルージュソリテール",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "23.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ワイドラトゥール",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "49.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ワタシマツワ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "137.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   }
+               ]
+}
