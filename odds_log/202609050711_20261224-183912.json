@@ -1,0 +1,120 @@
+{
+    "id":  "202609050711",
+    "taken":  "2026-12-24 18:39:12",
+    "status":  "yoso",
+    "official":  "2026-12-24 18:30:33",
+    "horses":  [
+                   {
+                       "name":  "アルテヴェローチェ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "62.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ウインマーベル",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "17.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "エコロヴァルツ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "34.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "エーティーマクフィ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "37.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "カヴァレリッツォ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "4.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "シックスペンス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "12.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ダイヤモンドノット",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "2.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ダノンマッキンリー",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "27.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "トライアンフパス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "22.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "マイネルチケット",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "13.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヤブサメ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "19.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヤマニンアルリフラ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "50.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヤンキーバローズ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "26.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ルガル",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "8.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   }
+               ]
+}
