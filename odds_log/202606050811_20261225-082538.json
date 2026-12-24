@@ -1,0 +1,136 @@
+{
+    "id":  "202606050811",
+    "taken":  "2026-12-25 08:25:38",
+    "status":  "yoso",
+    "official":  "2026-12-25 08:15:46",
+    "horses":  [
+                   {
+                       "name":  "クロワデュノール",
+                       "num":  "1",
+                       "cancel":  false,
+                       "win":  "4.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ダノンデサイル",
+                       "num":  "2",
+                       "cancel":  false,
+                       "win":  "4.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "エコロディノス",
+                       "num":  "3",
+                       "cancel":  false,
+                       "win":  "56.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "アドマイヤテラ",
+                       "num":  "4",
+                       "cancel":  false,
+                       "win":  "23.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ファミリータイム",
+                       "num":  "5",
+                       "cancel":  false,
+                       "win":  "52.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヴェルテンベルク",
+                       "num":  "6",
+                       "cancel":  false,
+                       "win":  "111.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "コスモキュランダ",
+                       "num":  "7",
+                       "cancel":  false,
+                       "win":  "50.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "メイショウタバル",
+                       "num":  "8",
+                       "cancel":  false,
+                       "win":  "18.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "スティンガーグラス",
+                       "num":  "9",
+                       "cancel":  false,
+                       "win":  "47.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "マスカレードボール",
+                       "num":  "10",
+                       "cancel":  false,
+                       "win":  "11.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "レガレイラ",
+                       "num":  "11",
+                       "cancel":  false,
+                       "win":  "8.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヘデントール",
+                       "num":  "12",
+                       "cancel":  false,
+                       "win":  "15.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ロブチェン",
+                       "num":  "13",
+                       "cancel":  false,
+                       "win":  "5.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ジュウリョクピエロ",
+                       "num":  "14",
+                       "cancel":  false,
+                       "win":  "24.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "バステール",
+                       "num":  "15",
+                       "cancel":  false,
+                       "win":  "13.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ゴリアット",
+                       "num":  "16",
+                       "cancel":  false,
+                       "win":  "9.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   }
+               ]
+}
