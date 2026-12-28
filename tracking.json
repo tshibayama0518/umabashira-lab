@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-28 02:18",
+    "updated":  "2026-12-28 18:49",
     "races":  [
                   {
                       "id":  "202603030511",
@@ -420,6 +420,96 @@
                                   "trio":  0,
                                   "value":  620
                               }
+                  },
+                  {
+                      "id":  "202606050711",
+                      "date":  "2026-12-26",
+                      "race":  "ホープフルS",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-26 14:48:15",
+                      "honsei":  "ショウナンガレオン",
+                      "honFinish":  "4",
+                      "honOdds":  "2.4",
+                      "winner":  "スタースポット",
+                      "winnerMark":  "△",
+                      "winnerOdds":  "11.6",
+                      "favFinish":  "4",
+                      "favWinPay":  0,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  0,
+                                    "trio":  600,
+                                    "value":  100
+                                },
+                      "ret":  {
+                                  "win":  0,
+                                  "quinella":  0,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
+                  },
+                  {
+                      "id":  "202609050711",
+                      "date":  "2026-12-26",
+                      "race":  "阪神C",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-26 14:48:15",
+                      "honsei":  "ダイヤモンドノット",
+                      "honFinish":  "1",
+                      "honOdds":  "2.2",
+                      "winner":  "ダイヤモンドノット",
+                      "winnerMark":  "◎",
+                      "winnerOdds":  "2.2",
+                      "favFinish":  "1",
+                      "favWinPay":  220,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  100,
+                                    "trio":  1000,
+                                    "value":  200
+                                },
+                      "ret":  {
+                                  "win":  220,
+                                  "quinella":  0,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
+                  },
+                  {
+                      "id":  "202606050811",
+                      "date":  "2026-12-27",
+                      "race":  "有馬記念",
+                      "going":  "良",
+                      "oddsSource":  "発売中のオッズ",
+                      "predMade":  "2026-12-26 20:27:23",
+                      "honsei":  "レガレイラ",
+                      "honFinish":  "11",
+                      "honOdds":  "5.5",
+                      "winner":  "クロワデュノール",
+                      "winnerMark":  "○",
+                      "winnerOdds":  "4.0",
+                      "favFinish":  "1",
+                      "favWinPay":  400,
+                      "stake":  {
+                                    "win":  100,
+                                    "quinella":  400,
+                                    "wide":  0,
+                                    "trio":  600,
+                                    "value":  100
+                                },
+                      "ret":  {
+                                  "win":  0,
+                                  "quinella":  0,
+                                  "wide":  0,
+                                  "trio":  0,
+                                  "value":  0
+                              }
                   }
               ],
     "week":  [
@@ -429,7 +519,7 @@
                      "start":  "15:45",
                      "name":  "ホープフルS",
                      "grade":  "G1",
-                     "recorded":  false
+                     "recorded":  true
                  },
                  {
                      "id":  "202609050711",
@@ -437,7 +527,7 @@
                      "start":  "15:20",
                      "name":  "阪神C",
                      "grade":  "G2",
-                     "recorded":  false
+                     "recorded":  true
                  },
                  {
                      "id":  "202606050811",
@@ -445,7 +535,7 @@
                      "start":  "15:40",
                      "name":  "有馬記念",
                      "grade":  "G1",
-                     "recorded":  false
+                     "recorded":  true
                  }
              ]
 }
