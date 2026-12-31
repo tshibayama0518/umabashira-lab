@@ -1,0 +1,176 @@
+{
+    "id":  "202706010111",
+    "taken":  "2026-12-31 18:40:37",
+    "status":  "yoso",
+    "official":  "2026-12-31 18:30:20",
+    "horses":  [
+                   {
+                       "name":  "アマイ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "61.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ヴェローチェエラ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "26.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "オニャンコポン",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "74.8",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "カラマティアノス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "5.3",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "キャントウェイト",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "42.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "グランディア",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "23.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "コスモフリーゲン",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "13.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "サトノシャイニング",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "5.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "シャンパンカラー",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "72.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ショウナンアデイブ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "89.7",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "シーズンリッチ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "80.5",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "タガノデュード",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "6.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "トロヴァトーレ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "10.1",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "バッデレイト",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "9.4",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ビーアストニッシド",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "494.2",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "フィーリウス",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "37.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ベストミーエヴァー",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "12.0",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ボーンディスウェイ",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "94.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "マイネルモーント",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "35.6",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "ミッキーゴールド",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "9.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   },
+                   {
+                       "name":  "リカンカブール",
+                       "num":  "",
+                       "cancel":  false,
+                       "win":  "97.9",
+                       "placeMin":  "",
+                       "placeMax":  ""
+                   }
+               ]
+}
